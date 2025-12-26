@@ -1,0 +1,6 @@
+Data Protection Policy – Version 1
+
+1. All customer personal data must be encrypted at rest.
+2. Access to customer data is restricted to authorized employees only.
+3. Data must not be shared with third parties without consent.
+4. The organization must comply with GDPR regulations.
